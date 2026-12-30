@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build & distribution artifacts
+dist/
+fb_job_hunter/dist/
+fb_job_hunter/build/windows/tmp/
+fb_job_hunter/build/mac/tmp/
+fb_job_hunter/ui/icon/icon.ico
+*.spec
+
+# Sensitive user data & Facebook session
+fb_job_hunter/data/fb_profile/
+fb_job_hunter/data/commented_posts.json
+fb_job_hunter/data/config.json
+
+# OS files
+.DS_Store
+Thumbs.db
